@@ -18,7 +18,7 @@
 |GPIO27| DB7                     | Output |
 |GPIO13| LCD Backlight           | Output |
 
-#### Fault LED
+### Fault LED
 |GPIO|Signal Name|I/O|
 |------|-------------------------|--------|
 |GPIO14| Fault led               | Output |
