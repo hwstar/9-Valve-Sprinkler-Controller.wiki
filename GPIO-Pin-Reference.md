@@ -1,5 +1,5 @@
 
-#### Button Inputs
+### Button Inputs
 |GPIO| Button Location|I/O|
 |------|-------------------------|--------|
 |GPIO32| Button 1 (Top)          | Input  |
@@ -7,7 +7,7 @@
 |GPIO34| Button 3 (Bottom)       | Input  |
 |GPIO0 | Boot (Internal Only)    | Input  |
 
-#### Display Signals
+### Display Signals
 |GPIO|Display Signal Name|I/O|
 |------|-------------------------|--------|
 |GPIO17| RS                      | Output |
@@ -24,7 +24,7 @@
 |GPIO14| Fault led               | Output |
 
 
-#### I2C signals
+### I2C signals
 |GPIO|Signal Name|I/O|
 |------|-------------------------|-------|
 |GPIO21| SDA                     | Inout |
