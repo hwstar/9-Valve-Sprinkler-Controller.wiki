@@ -36,7 +36,7 @@
 |GPIO19| Valve 0 Enable          | Output|
 
 
-#### Watchdog Relay
+### Watchdog Relay
 |GPIO|Signal Name|I/O|
 |------|-------------------------|-------|
 |GPIO16| Watchdog Relay          | Output|
