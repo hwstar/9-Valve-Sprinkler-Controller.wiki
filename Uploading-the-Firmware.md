@@ -20,7 +20,7 @@ There are 2 tact switches on the board which are only accessible with the front 
 to the 2 pin power connector, and the serial cable to J201 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the EN switch depressed, release the BOOT switch. One second after
 the red LED lights, release the EN switch. The red LED should stay lit if this is done correctly.
 
-The board is now ready to a accept firmware upload via the serial cable.
+The board is now ready to accept firmware upload via the serial cable.
 
 To compile the firmware, make sure you have renamed secrets-sample.conf to secrets.conf, changed it to suit your WIFI network, then run the following command in the top level repository directory:
 
