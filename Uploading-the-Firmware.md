@@ -50,7 +50,7 @@ If you wait 30 seconds after boot then press and hold B3, then the IP address of
 
 Using the IP address you can view the status of the sprinkler controller by using a web browser.
 
-Once your firmware is loaded and runnng correctly, you can also do Over-The-Air Firmware updates from this point forward.
+Once your firmware is loaded and running correctly, you can also do Over-The-Air Firmware updates from this point forward.
 
-At this point, check Homeassistant to see if the Sprinkler controller shows up as a new device.
+At this point, check Home Assistant to see if the Sprinkler controller shows up as a new device.
 
