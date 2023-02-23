@@ -1,3 +1,17 @@
+### Installation of ESPHome ###
+
+If ESPHome isn't already installed on your PC, you'll need to install it before proceeding with the next section.
+The sprinkler firmware requires ESPHome 2023.2.1 or later. Since this is relatively new, a manual installation of
+ESPHome on a personal computer is recommended.
+
+https://esphome.io/guides/installing_esphome.html contains detailed instructions on how to install
+ESPHome on your PC.
+
+
+
+### Compiling and Uploading the Firmware ###
+
+
 
 There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the 24VAC transformer
 to the 2 pin power connector, and the serial cable to J201 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the EN switch depressed, release the BOOT switch. One second after
