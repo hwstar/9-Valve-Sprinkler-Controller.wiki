@@ -35,8 +35,8 @@ i2c:
 .
 
 pca9554:
-    id: pca9554_valves_1_8
-    address: 0x38 # For the PCA9554A part
+  id: pca9554_valves_1_8
+  address: 0x38 # For the PCA9554A part
 .
 .
 .
