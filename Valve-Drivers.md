@@ -21,7 +21,14 @@ For the valves controlled over I2C, the following table shows how the bit number
 
 ##### Valve 0 GPIO
 ```
-
+switch:
+  - platform: gpio
+    id: valve0
+    pin:
+      number: GPIO19
+      mode:
+        output: true
+      inverted: false
 ```
 
 ##### I2C
