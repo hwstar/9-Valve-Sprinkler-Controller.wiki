@@ -24,6 +24,8 @@ J401 is the valve connector. It has the following pinout:
 | 11 | Valve Return|
 | 12 | Valve Return|
 
+Valve wires are connected to one of pins 1-9 and a valve return terminal.
+
 
 Note: The valves used must not draw more than 0.4 amps each. Do not put more then 1 valve on a valve driver.
 
