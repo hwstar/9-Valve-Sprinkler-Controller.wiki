@@ -17,3 +17,40 @@ For the valves controlled over I2C, the following table shows how the bit number
 | 6 | Valve 7|
 | 7 | Valve 8|
 
+#### YAML Example
+
+##### Valve 0 GPIO
+```
+
+```
+
+##### I2C
+```
+i2c:
+  sda: 21
+  scl: 22
+  id: bus_a
+.
+.
+.
+
+pca9554:
+    id: pca9554_valves_1_8
+    address: 0x38 # For the PCA9554A part
+.
+.
+.
+
+switch:
+ - platform: gpio
+    id: valve1
+    pin:
+      pca9554: pca9554_valves_1_8
+      number: 0
+      mode:
+        output: true
+      inverted: false
+```
+
+
+
