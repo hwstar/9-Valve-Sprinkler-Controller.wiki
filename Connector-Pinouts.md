@@ -20,9 +20,9 @@ J401 is the valve connector. It has the following pinout:
 | 7  | Valve 6|
 | 8  | Valve 7|
 | 9  | Valve 8|
-| 10 | Valve Common|
-| 11 | Valve Common|
-| 12 | Valve Common|
+| 10 | Valve Return|
+| 11 | Valve Return|
+| 12 | Valve Return|
 
 
 Note: The valves used must not draw more than 0.4 amps each. Do not put more then 1 valve on a valve driver.
