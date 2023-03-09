@@ -1,0 +1,25 @@
+
+## Mounting
+
+The sprinkler controller can either be mounted using the 4 screw holes which will accept a #6 wood screw (not supplied), or it can be mounted on a DIN Rail. 
+
+Caution: When mounting to a back board using wood screws, use a manual screwdriver and do not over-tighten the screws! Over-tightening will crack the plastic of the enclosure. 
+
+## Wiring
+
+There are 2 pluggable screw terminal blocks provided with the hardware. One is a 2 pin connector for the power transformer, and the other is a 12 pin connector for the valves.
+
+### 2 Pin Transformer Connector
+Attach the 2 pin power connector to a piece of 2 conductor 20 AWG wire (not supplied) and connect the other end to your 24VAC transformer (Not supplied)
+
+Polarity is not important as the power is 24VAC.
+
+### 12 Pin Valve Connector
+
+The 12 pin connector is used to connect your solenoid valves to the sprinkler controller. 
+
+From the left most position (pin 1), on the connector, the pinout as as follows:
+
+
+
+
