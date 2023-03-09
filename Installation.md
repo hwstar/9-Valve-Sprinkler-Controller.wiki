@@ -10,7 +10,7 @@ Caution: When mounting to a back board using wood screws, use a manual screwdriv
 There are 2 pluggable screw terminal blocks provided with the hardware. One is a 2 pin connector for the power transformer, and the other is a 12 pin connector for the valves.
 
 ### 2 Pin Transformer Connector
-Attach the 2 pin power connector to a piece of 2 conductor 20 AWG wire (not supplied) and connect the other end to your 24VAC transformer (Not supplied)
+Attach the 2 pin power connector to a piece of 2 conductor 20 AWG cable (not supplied) and connect the other end to your 24VAC transformer (Not supplied)
 
 Polarity is not important as the power is 24VAC.
 
