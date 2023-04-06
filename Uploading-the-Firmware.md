@@ -7,6 +7,10 @@
 
 ### Installation of ESPHome ###
 
+#### Prerequisites
+
+If you haven't already done so, solder the 2 pushbutton switches to the board. These must be installed prior to loading your customized firmware on the board.
+
 If ESPHome isn't already installed on your PC, you'll need to install it before proceeding with the next section.
 The sprinkler firmware requires ESPHome 2023.2.1 or later. Since this is relatively new, a manual installation of
 ESPHome on a personal computer is recommended.
