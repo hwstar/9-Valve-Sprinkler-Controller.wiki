@@ -21,7 +21,7 @@ ESPHome on your PC.
 #### Compiling and Uploading the Firmware ####
 
 There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the 24VAC transformer
-to the 2 pin power connector, and the serial cable to J201 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the EN switch depressed, release the BOOT switch. One second after
+to the 2 pin power connector, and the serial cable to J201 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the BOOT switch depressed, release the EN switch. One second after
 the red LED lights, release the EN switch. The red LED should stay lit if this is done correctly.
 
 The board is now ready to accept firmware upload via the serial cable.
