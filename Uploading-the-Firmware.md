@@ -20,10 +20,11 @@ ESPHome on your PC.
 
 #### Compiling and Uploading the Firmware ####
 
+You will need to create a secrets file. Save a copy of secrets-sample.yaml as secrets.yaml, then modify that file with the passwords you want to use.
+
 Select the .yaml file which you want to use. There are 2 of them: esp32-sprinkler.yaml, and esp32-sprinkler-without-improv.yaml.
 The yaml file esp32-sprinkler.yaml utilizes the improv provisioning feature. If you want to configure without using improv,
-use the esp32-sprinkler-without-improv.yaml file. To use the esp32-sprinkler-without-improv.yaml. You will need to create
-a secrets file. Save a copy of secrets-sample.yaml as secrets.yaml, then modify that file with your WIFI credentials.
+use the esp32-sprinkler-without-improv.yaml file. 
 
 There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the 24VAC transformer
 to the 2 pin power connector, and the serial cable to J201 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the BOOT switch depressed, release the EN switch. One second after
