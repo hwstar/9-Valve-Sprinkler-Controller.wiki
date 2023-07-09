@@ -31,10 +31,14 @@ the red LED lights, release the EN switch. The red LED should stay lit if this i
 
 The board is now ready to accept firmware upload via the serial cable.
 
-To compile the firmware, make sure you have renamed secrets-sample.conf to secrets.conf, changed it to suit your WIFI network, then run the following command in the top level repository directory:
 
 ```
 esphome run esp32-sprinkler.yaml
+
+-or-
+
+esphome run esp32-sprinkler-without-improv.yaml
+
 ```
 
 You should then see something like:
